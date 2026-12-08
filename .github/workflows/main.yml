@@ -26,6 +26,8 @@ jobs:
           playwright install-deps chromium
 
       - name: Run bot
+        env:
+          TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
         run: python bot.py
 
       - name: Save seen posts
