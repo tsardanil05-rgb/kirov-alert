@@ -5,7 +5,7 @@ from playwright.sync_api import sync_playwright
 # ================= НАСТРОЙКИ =================
 # Соберите адрес канала МЧС: https:// + max.ru + /id4345091888_gos
 MAX_CHANNEL_URL = "https://max.ru/id4345091888_gos"
-TG_BOT_TOKEN = "9264315832:AAGHrBM4cf2WQmBX_-en_FxCLQ0zriNR6jg"
+TG_BOT_TOKEN = os.environ.get("9264315832:AAGHrBM4cf2WQmBX_-en_FxCLQ0zriNR6jg")
 TG_CHAT_ID = "1311426622"
 
 ALARM_KEYWORDS = [
